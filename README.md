@@ -35,10 +35,12 @@ Le travail s'articule autour de trois étapes principales :
 - Identification progressive du seuil de coupe optimal sans connaissance préalable de la dynamique.
 - Étude numérique de la convergence de l'algorithme vers la stratégie optimale.
 
+#
 ## Contenu du dépôt
 
-- `Rapport_Gestion_Foret.pdf` : rapport complet présentant la modélisation mathématique, les méthodes numériques, les résultats obtenus et les annexes.
-- `Code_Gestion_Foret.ipynb` : notebook Python contenant l'implémentation numérique et les simulations du projet.
+- [Rapport_Gestion_Forêt.pdf](Rapport_Gestion_Forêt.pdf) : rapport complet présentant la modélisation mathématique, les méthodes numériques, les résultats obtenus et les annexes.
+- [Code_Gestion_Forêt.ipynb](Code_Gestion_Forêt.ipynb) : notebook Python contenant l'implémentation numérique et les simulations du projet.
+
 
 ## Référence bibliographique
 
