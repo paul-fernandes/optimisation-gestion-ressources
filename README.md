@@ -37,9 +37,9 @@ Le travail s'articule autour de trois étapes principales :
 
 ## Contenu du dépôt
 
-- [Rapport PDF](Rapport_Gestion_Forêt.pdf) : rapport complet présentant la modélisation mathématique, les méthodes numériques, les résultats obtenus et les annexes.
+- [Rapport PDF](Rapport_Gestion_Foret.pdf) : rapport complet présentant la modélisation mathématique, les méthodes numériques, les résultats obtenus et les annexes.
 
-- [Code Python](Code_Gestion_Forêt.ipynb) : notebook Python contenant l'implémentation numérique et les simulations du projet.
+- [Code Python](Code_Gestion_Foret.ipynb) : notebook Python contenant l'implémentation numérique et les simulations du projet.
 
 
 ## Référence bibliographique
